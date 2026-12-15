@@ -1,0 +1,277 @@
+{
+  "global_slots": {
+    "f7uOxY9mM1U#9#M": [
+      "0x72a9688"
+    ],
+    "Ovb2dSJOAuE#8#6": [
+      "0x72a9698"
+    ],
+    "nEuTkSQAQFw#8#6": [
+      "0x72a96d8"
+    ],
+    "c5-Jw-LTekM#8#6": [
+      "0x72a96e0"
+    ],
+    "St4apgcBNfo#8#6": [
+      "0x72a96e8"
+    ],
+    "NLwJ3q+64bY#8#6": [
+      "0x72a96f8"
+    ],
+    "tIhsqj0qsFE#8#6": [
+      "0x72a9738"
+    ],
+    "gQX+4GDQjpM#8#6": [
+      "0x72a9748"
+    ],
+    "lKEN2IebgJ0#8#6": [
+      "0x72a9788"
+    ],
+    "H8AprKeZtNg#8#6": [
+      "0x72a9790"
+    ],
+    "Y7aJ1uydPMo#8#6": [
+      "0x72a9798"
+    ],
+    "Cv+zC4EjGMA#8#6": [
+      "0x72a97a0"
+    ],
+    "H4fcpQOpc08#8#6": [
+      "0x72a97a8"
+    ],
+    "7brRfHVVAlI#8#6": [
+      "0x72a97b0"
+    ],
+    "Qoo175Ig+-k#8#6": [
+      "0x72a97b8"
+    ],
+    "yLE5H3058Ao#8#6": [
+      "0x72a97c0"
+    ],
+    "-L+-8F0+gBc#8#6": [
+      "0x72a97c8"
+    ],
+    "FQ9NFbBHb5Y#8#6": [
+      "0x72a97d0"
+    ],
+    "wiR+rIcbnlc#8#6": [
+      "0x72a97d8"
+    ],
+    "E14mW8pVpoE#8#6": [
+      "0x72a97e0"
+    ],
+    "1kZFcktOm+s#8#6": [
+      "0x72a97e8"
+    ],
+    "2sWzhYqFH4E#8#6": [
+      "0x72a97f0"
+    ],
+    "MpiTv3MErEQ#8#6": [
+      "0x72a9800"
+    ],
+    "EMNG6cHitlQ#8#6": [
+      "0x72a9850"
+    ],
+    "9iXtwvGVFRI#8#6": [
+      "0x72a9870"
+    ],
+    "lJnP-cn0cvQ#8#6": [
+      "0x72a9878"
+    ],
+    "2X5agFjKxMc#8#6": [
+      "0x72a9880"
+    ],
+    "-mLzBSk-VGs#8#6": [
+      "0x72a98c0"
+    ],
+    "KfcTPbeaOqg#8#6": [
+      "0x72a98c8"
+    ],
+    "jSquWN7i7lc#8#6": [
+      "0x72a98d0"
+    ],
+    "5PfqUBaQf4g#8#6": [
+      "0x72a98d8"
+    ],
+    "JrUnjJ-PCTg#8#6": [
+      "0x72a98e0"
+    ],
+    "otUQuZa-mv0#P#P": [
+      "0x72a98e8"
+    ],
+    "-PoIzr3PEk0#z#x": [
+      "0x72a98f0"
+    ],
+    "8Ijx3Srynh0#8#6": [
+      "0x72a9900"
+    ]
+  },
+  "entry": "0x80",
+  "calls": [
+    {
+      "pc": "0x94",
+      "target": "0x5252c20",
+      "slot": "0x72a9aa0",
+      "symbol": "bzQExy189ZI#8#6",
+      "library": "libc",
+      "name": "_init_env"
+    },
+    {
+      "pc": "0x9c",
+      "target": "0x5252c30",
+      "slot": "0x72a9aa8",
+      "symbol": "8G2LB+A3rzg#8#6",
+      "library": "libc",
+      "name": "atexit"
+    },
+    {
+      "pc": "0xa8",
+      "target": "0x5252c30",
+      "slot": "0x72a9aa8",
+      "symbol": "8G2LB+A3rzg#8#6",
+      "library": "libc",
+      "name": "atexit"
+    },
+    {
+      "pc": "0xad",
+      "target": "0x20"
+    },
+    {
+      "pc": "0xba",
+      "target": "0x50c0"
+    },
+    {
+      "pc": "0xc3",
+      "target": "0x5252c40",
+      "slot": "0x72a9ab0",
+      "symbol": "XKRegsFpEpk#8#6",
+      "library": "libc",
+      "name": null
+    },
+    {
+      "pc": "0xca",
+      "target": "0x5252c50",
+      "slot": "0x72a9ab8",
+      "symbol": "uMei1W9uyNo#8#6",
+      "library": "libc",
+      "name": "exit"
+    }
+  ],
+  "needed": [
+    "libSceAcm.prx",
+    "libSceAgcDriver.prx",
+    "libSceAgc.prx",
+    "libSceAjm.native.prx",
+    "libSceAppContent.prx",
+    "libSceAudio3d.prx",
+    "libSceAudioIn.prx",
+    "libSceAudioOut.prx",
+    "libSceCommonDialog.prx",
+    "libSceContentExport.prx",
+    "libSceConvertKeycode.prx",
+    "libkernel.prx",
+    "libSceErrorDialog.prx",
+    "libSceGameUpdate.prx",
+    "libSceHttp2.prx",
+    "libSceHttp.prx",
+    "libSceImeDialog.prx",
+    "libSceIme.prx",
+    "libSceJpegEnc.prx",
+    "libSceJson2.prx",
+    "libSceKeyboard.prx",
+    "libSceLoginDialog.prx",
+    "libSceMouse.prx",
+    "libSceMsgDialog.native.prx",
+    "libSceNetCtl.prx",
+    "libSceNet.prx",
+    "libSceNgs2.prx",
+    "libSceNpGameIntent.prx",
+    "libSceNpAuth.prx",
+    "libSceNpCommerce.prx",
+    "libSceNpCppWebApi.prx",
+    "libSceNpEntitlementAccess.prx",
+    "libSceNpManager.prx",
+    "libSceNpTrophy2.prx",
+    "libSceNpUniversalDataSystem.prx",
+    "libSceNpUtility.prx",
+    "libSceNpWebApi2.prx",
+    "libScePad.prx",
+    "libScePlayGoDialog.prx",
+    "libScePlayGo.prx",
+    "libScePsml_debug.prx",
+    "libSceRandom.prx",
+    "libSceRazorCpu.prx",
+    "libSceRtc.prx",
+    "libSceSaveDataDialog.native.prx",
+    "libSceSaveData.native.prx",
+    "libSceSharePlay.prx",
+    "libSceSigninDialog.prx",
+    "libSceSsl.prx",
+    "libSceSysmodule.prx",
+    "libSceSystemGesture.prx",
+    "libSceSystemService.prx",
+    "libSceTextToSpeech2.prx",
+    "libSceUlt.prx",
+    "libSceUserService.prx",
+    "libSceVideoOut.prx",
+    "libSceWebBrowserDialog.prx",
+    "libc.prx",
+    "libSceAmpr.prx"
+  ],
+  "plt_slots": 1306,
+  "rela_va": 132517296,
+  "rela_types": {
+    "8": 1422534,
+    "1": 59407,
+    "6": 35
+  },
+  "undefined_rela": {
+    "P330P3dFF68#8#6": 1,
+    "f7uOxY9mM1U#9#M": 1,
+    "zr094EQ39Ww#8#6": 4815,
+    "byV+FWlAnB4#8#6": 1760,
+    "pZ9WXcClPO8#8#6": 42850,
+    "Ovb2dSJOAuE#8#6": 1,
+    "nEuTkSQAQFw#8#6": 1,
+    "c5-Jw-LTekM#8#6": 1,
+    "St4apgcBNfo#8#6": 1,
+    "9ByRMdo7ywg#8#6": 9961,
+    "NLwJ3q+64bY#8#6": 1,
+    "tIhsqj0qsFE#8#6": 2,
+    "gQX+4GDQjpM#8#6": 2,
+    "lKEN2IebgJ0#8#6": 1,
+    "H8AprKeZtNg#8#6": 1,
+    "Y7aJ1uydPMo#8#6": 2,
+    "Cv+zC4EjGMA#8#6": 1,
+    "H4fcpQOpc08#8#6": 1,
+    "7brRfHVVAlI#8#6": 1,
+    "Qoo175Ig+-k#8#6": 1,
+    "yLE5H3058Ao#8#6": 1,
+    "-L+-8F0+gBc#8#6": 1,
+    "FQ9NFbBHb5Y#8#6": 1,
+    "wiR+rIcbnlc#8#6": 1,
+    "E14mW8pVpoE#8#6": 1,
+    "1kZFcktOm+s#8#6": 1,
+    "BJCgW9-OxLA#8#6": 1,
+    "tyHd3P7oDrU#8#6": 5,
+    "bLPn1gfqSW8#8#6": 2,
+    "2sWzhYqFH4E#8#6": 1,
+    "MpiTv3MErEQ#8#6": 1,
+    "n2kx+OmFUis#8#6": 1,
+    "EMNG6cHitlQ#8#6": 1,
+    "9iXtwvGVFRI#8#6": 1,
+    "lJnP-cn0cvQ#8#6": 1,
+    "2X5agFjKxMc#8#6": 1,
+    "-mLzBSk-VGs#8#6": 1,
+    "KfcTPbeaOqg#8#6": 1,
+    "jSquWN7i7lc#8#6": 1,
+    "5PfqUBaQf4g#8#6": 1,
+    "JrUnjJ-PCTg#8#6": 1,
+    "aeHxLWwq0gQ#8#6": 4,
+    "CSEjkTYt5dw#8#6": 4,
+    "otUQuZa-mv0#P#P": 1,
+    "-PoIzr3PEk0#z#x": 1,
+    "8Ijx3Srynh0#8#6": 1
+  },
+  "relative_prefix": 1422534
+}

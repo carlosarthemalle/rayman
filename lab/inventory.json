@@ -1,0 +1,109 @@
+{
+  "file": "EP0001-PPSA34056_00-GAME000000000000.pkg",
+  "size": 23241206065,
+  "magic": "7f464948",
+  "signatures": {
+    "\u007fELF": [
+      65952,
+      197024,
+      161068580,
+      161395566,
+      161518179,
+      164430240,
+      166347498,
+      166595853,
+      166668643,
+      175018186,
+      1124890812,
+      3235915552,
+      3487453731,
+      4525650909,
+      5240599508,
+      13118730981,
+      20728961647,
+      21360157299,
+      22403984159
+    ],
+    "eboot.bin": [
+      122840290,
+      23227065455
+    ],
+    "param.json": [
+      161901828,
+      161903164,
+      23134289188
+    ]
+  },
+  "elf64_x86": [
+    {
+      "offset": "0x101a0",
+      "type": "0xfe18",
+      "entry": "0x0",
+      "program_headers": 13
+    },
+    {
+      "offset": "0x301a0",
+      "type": "0xfe10",
+      "entry": "0x80",
+      "program_headers": 14
+    },
+    {
+      "offset": "0x999b624",
+      "type": "0xfe18",
+      "entry": "0x0",
+      "program_headers": 14
+    },
+    {
+      "offset": "0x99eb36e",
+      "type": "0xfe18",
+      "entry": "0x0",
+      "program_headers": 14
+    },
+    {
+      "offset": "0x9a09263",
+      "type": "0xfe18",
+      "entry": "0x0",
+      "program_headers": 14
+    },
+    {
+      "offset": "0x9cd01a0",
+      "type": "0xfe18",
+      "entry": "0x0",
+      "program_headers": 14
+    },
+    {
+      "offset": "0x9ea42ea",
+      "type": "0xfe18",
+      "entry": "0x0",
+      "program_headers": 14
+    },
+    {
+      "offset": "0x9ee0d0d",
+      "type": "0xfe18",
+      "entry": "0x0",
+      "program_headers": 14
+    },
+    {
+      "offset": "0x9ef2963",
+      "type": "0xfe18",
+      "entry": "0x0",
+      "program_headers": 14
+    },
+    {
+      "offset": "0xa6e90ca",
+      "type": "0xfe18",
+      "entry": "0x0",
+      "program_headers": 14
+    }
+  ],
+  "zip_entries": [
+    "common/etc/naps_meta_18.dat",
+    "common/etc/naps_meta_300.dat",
+    "common/etc/naps_meta_301.dat",
+    "common/etc/naps_meta_302.dat",
+    "common/etc/naps_meta_308.dat",
+    "common/etc/playgo-chunk.dat",
+    "config/EP0001-PPSA34056_00-GAME000000000000/playgo-chunk.crc",
+    "config/EP0001-PPSA34056_00-GAME000000000000/playgo-scenario.json"
+  ]
+}

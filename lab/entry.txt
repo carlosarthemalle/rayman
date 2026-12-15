@@ -1,0 +1,2 @@
+ELF 0x301a0, entrada virtual 0x80, posição estimada no PKG 0x59db0
+Segmento executável de 86343180 bytes. Início: 55 48 89 e5 41 57 41 56 53 50

@@ -1,0 +1,10 @@
+  01   Imagem ELF         5 segmentos • 160.31 MiB em RAM
+  02   Relocações         1422534 endereços verificados
+  03   Entrada            0x80 → _init_env
+  04   libc simulada      Dois registros atexit • 0x1607B20
+  05   Sincronização      514 semáforos virtuais
+  06   Relógio simulado   1 GHz • 0x1605100
+  07   Calibração         41 instruções recompiladas • máscara 31
+  08   Memória            13 blocos recompilados • 2 chamadas memset
+
+  Fim da demonstração em 0x1F62CD0

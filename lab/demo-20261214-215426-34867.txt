@@ -1,0 +1,15 @@
+
+  RAYMAN   /   Laboratório de inicialização     •     PPSA34056
+  ──────────────────────────────────────────────────────────────
+  Interpretação parcial do PKG local em modo de leitura.
+  Serviços do sistema simulados. Sem vídeo, áudio ou menu.
+
+  01   Imagem ELF         5 segmentos • 160.31 MiB em RAM
+  02   Relocações         1422534 endereços verificados
+  03   Entrada            0x80 → _init_env
+  04   libc simulada      Dois registros atexit • 0x1607B20
+  05   Sincronização      514 semáforos virtuais
+  06   Relógio simulado   1 GHz • 0x1605100
+  07   Calibração         48 pausas • 16000 ciclos simulados
+
+  Fim da demonstração em 0x16051F2

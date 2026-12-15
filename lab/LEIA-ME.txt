@@ -1,0 +1,6 @@
+Legion Go S | SteamOS x86-64
+Extraia a pasta em Downloads no modo Desktop. Na pasta extraída, abra o
+Konsole e execute sh rodar.sh. Não use sudo. O script verifica SHA-256,
+dá permissão de execução aos oito testes e grava resultado-*.txt.
+O PKG não é necessário. Nenhum dado é enviado pela rede.
+Os testes são de laboratório e não inicializam o jogo.
